@@ -1,0 +1,11 @@
+pillow
+numpy
+matplotlib
+tqdm
+accelerate==1.15.0
+datasets==5.2.0
+diffusers==0.42.1
+peft==0.21.2
+safetensors==0.8.0
+torch==2.14.1+cu130
+transformers==5.22.2
